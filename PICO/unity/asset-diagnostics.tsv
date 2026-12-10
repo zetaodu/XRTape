@@ -1,0 +1,18 @@
+component_type	warning_count	reason
+Unity.XR.PXR.Debugger.PXR_CloseButton	5	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_DefaultButton	3	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_DeviceManager	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_DragButton	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_FolderButton	3	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_InspectorItem	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_InspectorManager	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_LogButton	3	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_LogManager	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_MessageController	3	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_PicoDebuggerSO	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_ToolButton	2	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_ToolManager	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_Tool_Ruler	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_Tool_TimerController	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_UIController	1	Script ID is invalid
+Unity.XR.PXR.Debugger.PXR_UIManager	1	Script ID is invalid

@@ -1,0 +1,207 @@
+type	managed_declaration	rva	arm64_bytes	pseudocode_file	pseudocode_line	assembly_file	assembly_line
+UnitySourceGeneratedAssemblyMonoScriptTypes_v1	private static UnitySourceGeneratedAssemblyMonoScriptTypes_v1.MonoScriptData Get()	0x1D53EC4	244	native/UnitySourceGeneratedAssemblyMonoScriptTypes_v1.c	3	native/arm64/UnitySourceGeneratedAssemblyMonoScriptTypes_v1.asm	3
+UnitySourceGeneratedAssemblyMonoScriptTypes_v1	public void .ctor()	0x1D53FB8	8	native/UnitySourceGeneratedAssemblyMonoScriptTypes_v1.c	42	native/arm64/UnitySourceGeneratedAssemblyMonoScriptTypes_v1.asm	68
+XRCoreHelper.CameraPreviewCanvas.Slot	public void .ctor()	0x1D59E18	16	native/CameraPreviewCanvas.c	3	native/arm64/CameraPreviewCanvas.asm	3
+XRCoreHelper.CameraPreviewCanvas.<>c__DisplayClass52_0	public void .ctor()	0x1D57AA8	8	native/CameraPreviewCanvas.c	14	native/arm64/CameraPreviewCanvas.asm	11
+XRCoreHelper.CameraPreviewCanvas.<>c__DisplayClass52_0	internal void <OpenInternalPreview>b__0(XRCoreCameraPreview.PreviewInfo info)	0x1D59F78	200	native/CameraPreviewCanvas.c	24	native/arm64/CameraPreviewCanvas.asm	17
+XRCoreHelper.CameraPreviewCanvas.<>c__DisplayClass52_0	internal void <OpenInternalPreview>b__1(int h, string msg)	0x1D5A040	36	native/CameraPreviewCanvas.c	68	native/arm64/CameraPreviewCanvas.asm	71
+XRCoreHelper.CameraPreviewCanvas.<>c__DisplayClass52_0	internal void <OpenInternalPreview>b__2(int h)	0x1D5A064	36	native/CameraPreviewCanvas.c	88	native/arm64/CameraPreviewCanvas.asm	84
+XRCoreHelper.CameraPreviewCanvas.<>c__DisplayClass55_0	public void .ctor()	0x1D58BDC	8	native/CameraPreviewCanvas.c	110	native/arm64/CameraPreviewCanvas.asm	97
+XRCoreHelper.CameraPreviewCanvas.<>c__DisplayClass55_0	internal void <TryOpenUvc>b__0(XRCoreCameraPreview.PreviewInfo info)	0x1D5A088	64	native/CameraPreviewCanvas.c	120	native/arm64/CameraPreviewCanvas.asm	103
+XRCoreHelper.CameraPreviewCanvas.<>c__DisplayClass55_0	internal void <TryOpenUvc>b__1(int h, string msg)	0x1D5A0C8	36	native/CameraPreviewCanvas.c	143	native/arm64/CameraPreviewCanvas.asm	123
+XRCoreHelper.CameraPreviewCanvas.<>c__DisplayClass55_0	internal void <TryOpenUvc>b__2(int h)	0x1D5A0EC	36	native/CameraPreviewCanvas.c	163	native/arm64/CameraPreviewCanvas.asm	136
+XRCoreHelper.CameraPreviewCanvas.<EnsureCameraPermission>d__51	public void .ctor(int <>1__state)	0x1D57818	40	native/CameraPreviewCanvas.c	185	native/arm64/CameraPreviewCanvas.asm	149
+XRCoreHelper.CameraPreviewCanvas.<EnsureCameraPermission>d__51	private void System.IDisposable.Dispose()	0x1D5A110	4	native/CameraPreviewCanvas.c	197	native/arm64/CameraPreviewCanvas.asm	163
+XRCoreHelper.CameraPreviewCanvas.<EnsureCameraPermission>d__51	private bool MoveNext()	0x1D5A114	216	native/CameraPreviewCanvas.c	207	native/arm64/CameraPreviewCanvas.asm	168
+XRCoreHelper.CameraPreviewCanvas.<EnsureCameraPermission>d__51	private object System.Collections.Generic.IEnumerator<System.Object>.get_Current()	0x1D5A1EC	8	native/CameraPreviewCanvas.c	255	native/arm64/CameraPreviewCanvas.asm	226
+XRCoreHelper.CameraPreviewCanvas.<EnsureCameraPermission>d__51	private void System.Collections.IEnumerator.Reset()	0x1D5A1F4	56	native/CameraPreviewCanvas.c	266	native/arm64/CameraPreviewCanvas.asm	232
+XRCoreHelper.CameraPreviewCanvas.<EnsureCameraPermission>d__51	private object System.Collections.IEnumerator.get_Current()	0x1D5A22C	8	native/CameraPreviewCanvas.c	284	native/arm64/CameraPreviewCanvas.asm	250
+XRCoreHelper.CameraPreviewCanvas.<Start>d__39	public void .ctor(int <>1__state)	0x1D547A4	40	native/CameraPreviewCanvas.c	295	native/arm64/CameraPreviewCanvas.asm	256
+XRCoreHelper.CameraPreviewCanvas.<Start>d__39	private void System.IDisposable.Dispose()	0x1D5A234	4	native/CameraPreviewCanvas.c	307	native/arm64/CameraPreviewCanvas.asm	270
+XRCoreHelper.CameraPreviewCanvas.<Start>d__39	private bool MoveNext()	0x1D5A238	364	native/CameraPreviewCanvas.c	316	native/arm64/CameraPreviewCanvas.asm	275
+XRCoreHelper.CameraPreviewCanvas.<Start>d__39	private object System.Collections.Generic.IEnumerator<System.Object>.get_Current()	0x1D5AC00	8	native/CameraPreviewCanvas.c	401	native/arm64/CameraPreviewCanvas.asm	370
+XRCoreHelper.CameraPreviewCanvas.<Start>d__39	private void System.Collections.IEnumerator.Reset()	0x1D5AC08	56	native/CameraPreviewCanvas.c	411	native/arm64/CameraPreviewCanvas.asm	376
+XRCoreHelper.CameraPreviewCanvas.<Start>d__39	private object System.Collections.IEnumerator.get_Current()	0x1D5AC40	8	native/CameraPreviewCanvas.c	428	native/arm64/CameraPreviewCanvas.asm	394
+XRCoreHelper.CameraPreviewCanvas.<WaitForSharedContext>d__40	public void .ctor(int <>1__state)	0x1D54834	40	native/CameraPreviewCanvas.c	438	native/arm64/CameraPreviewCanvas.asm	400
+XRCoreHelper.CameraPreviewCanvas.<WaitForSharedContext>d__40	private void System.IDisposable.Dispose()	0x1D5AC48	4	native/CameraPreviewCanvas.c	450	native/arm64/CameraPreviewCanvas.asm	414
+XRCoreHelper.CameraPreviewCanvas.<WaitForSharedContext>d__40	private bool MoveNext()	0x1D5AC4C	424	native/CameraPreviewCanvas.c	460	native/arm64/CameraPreviewCanvas.asm	419
+XRCoreHelper.CameraPreviewCanvas.<WaitForSharedContext>d__40	private object System.Collections.Generic.IEnumerator<System.Object>.get_Current()	0x1D5AFEC	8	native/CameraPreviewCanvas.c	528	native/arm64/CameraPreviewCanvas.asm	529
+XRCoreHelper.CameraPreviewCanvas.<WaitForSharedContext>d__40	private void System.Collections.IEnumerator.Reset()	0x1D5AFF4	56	native/CameraPreviewCanvas.c	539	native/arm64/CameraPreviewCanvas.asm	535
+XRCoreHelper.CameraPreviewCanvas.<WaitForSharedContext>d__40	private object System.Collections.IEnumerator.get_Current()	0x1D5B02C	8	native/CameraPreviewCanvas.c	557	native/arm64/CameraPreviewCanvas.asm	553
+XRCoreHelper.CameraPreviewCanvas	public int get_InternalPreviewHandle()	0x1D53FC0	8	native/CameraPreviewCanvas.c	568	native/arm64/CameraPreviewCanvas.asm	559
+XRCoreHelper.CameraPreviewCanvas	private void set_InternalPreviewHandle(int value)	0x1D53FC8	8	native/CameraPreviewCanvas.c	577	native/arm64/CameraPreviewCanvas.asm	565
+XRCoreHelper.CameraPreviewCanvas	public int get_InternalActualWidth()	0x1D53FD0	8	native/CameraPreviewCanvas.c	587	native/arm64/CameraPreviewCanvas.asm	571
+XRCoreHelper.CameraPreviewCanvas	private void set_InternalActualWidth(int value)	0x1D53FD8	8	native/CameraPreviewCanvas.c	596	native/arm64/CameraPreviewCanvas.asm	577
+XRCoreHelper.CameraPreviewCanvas	public int get_InternalActualHeight()	0x1D53FE0	8	native/CameraPreviewCanvas.c	606	native/arm64/CameraPreviewCanvas.asm	583
+XRCoreHelper.CameraPreviewCanvas	private void set_InternalActualHeight(int value)	0x1D53FE8	8	native/CameraPreviewCanvas.c	615	native/arm64/CameraPreviewCanvas.asm	589
+XRCoreHelper.CameraPreviewCanvas	public List<CameraPreviewCanvas.UvcSlotInfo> GetOpenUvcSlots()	0x1D53FF0	840	native/CameraPreviewCanvas.c	625	native/arm64/CameraPreviewCanvas.asm	595
+XRCoreHelper.CameraPreviewCanvas	private Shader GetOesShader()	0x1D54338	576	native/CameraPreviewCanvas.c	804	native/arm64/CameraPreviewCanvas.asm	809
+XRCoreHelper.CameraPreviewCanvas	private Material CreatePerSlotMaterial()	0x1D54578	192	native/CameraPreviewCanvas.c	887	native/arm64/CameraPreviewCanvas.asm	957
+XRCoreHelper.CameraPreviewCanvas	private void Awake()	0x1D54638	256	native/CameraPreviewCanvas.c	926	native/arm64/CameraPreviewCanvas.asm	1009
+XRCoreHelper.CameraPreviewCanvas	private IEnumerator Start()	0x1D54738	108	native/CameraPreviewCanvas.c	983	native/arm64/CameraPreviewCanvas.asm	1077
+XRCoreHelper.CameraPreviewCanvas	private IEnumerator WaitForSharedContext(float timeoutSeconds)	0x1D547CC	104	native/CameraPreviewCanvas.c	1008	native/arm64/CameraPreviewCanvas.asm	1108
+XRCoreHelper.CameraPreviewCanvas	private void OnDestroy()	0x1D5485C	596	native/CameraPreviewCanvas.c	1032	native/arm64/CameraPreviewCanvas.asm	1138
+XRCoreHelper.CameraPreviewCanvas	private void WireRecordingControls()	0x1D54FC8	836	native/CameraPreviewCanvas.c	1163	native/arm64/CameraPreviewCanvas.asm	1291
+XRCoreHelper.CameraPreviewCanvas	private void UnwireRecordingControls()	0x1D54B88	780	native/CameraPreviewCanvas.c	1294	native/arm64/CameraPreviewCanvas.asm	1504
+XRCoreHelper.CameraPreviewCanvas	private void HandleVolumeKeyDown(int keyCode)	0x1D55DE4	200	native/CameraPreviewCanvas.c	1409	native/arm64/CameraPreviewCanvas.asm	1703
+XRCoreHelper.CameraPreviewCanvas	private void HandleRecordButtonClicked()	0x1D57218	128	native/CameraPreviewCanvas.c	1456	native/arm64/CameraPreviewCanvas.asm	1757
+XRCoreHelper.CameraPreviewCanvas	private void HandleRecorderStatus(string status)	0x1D572A8	160	native/CameraPreviewCanvas.c	1491	native/arm64/CameraPreviewCanvas.asm	1793
+XRCoreHelper.CameraPreviewCanvas	private void HandleRecorderSaveComplete(string path, int frames)	0x1D57348	232	native/CameraPreviewCanvas.c	1527	native/arm64/CameraPreviewCanvas.asm	1837
+XRCoreHelper.CameraPreviewCanvas	private void HandleRecorderSaveFailed(string error)	0x1D57430	200	native/CameraPreviewCanvas.c	1568	native/arm64/CameraPreviewCanvas.asm	1899
+XRCoreHelper.CameraPreviewCanvas	private void HandleRecordingStarted()	0x1D574F8	256	native/CameraPreviewCanvas.c	1607	native/arm64/CameraPreviewCanvas.asm	1953
+XRCoreHelper.CameraPreviewCanvas	private void HandleRecordingStopped()	0x1D575F8	456	native/CameraPreviewCanvas.c	1664	native/arm64/CameraPreviewCanvas.asm	2021
+XRCoreHelper.CameraPreviewCanvas	private IEnumerator EnsureCameraPermission()	0x1D577C0	88	native/CameraPreviewCanvas.c	1765	native/arm64/CameraPreviewCanvas.asm	2139
+XRCoreHelper.CameraPreviewCanvas	private void OpenInternalPreview()	0x1D57840	616	native/CameraPreviewCanvas.c	1788	native/arm64/CameraPreviewCanvas.asm	2165
+XRCoreHelper.CameraPreviewCanvas	private void OnUvcDevicesChanged()	0x1D58040	4	native/CameraPreviewCanvas.c	1880	native/arm64/CameraPreviewCanvas.asm	2323
+XRCoreHelper.CameraPreviewCanvas	private void RefreshUvcDevices()	0x1D58044	1608	native/CameraPreviewCanvas.c	1890	native/arm64/CameraPreviewCanvas.asm	2328
+XRCoreHelper.CameraPreviewCanvas	private void TryOpenUvc(string deviceName)	0x1D5882C	944	native/CameraPreviewCanvas.c	2156	native/arm64/CameraPreviewCanvas.asm	2734
+XRCoreHelper.CameraPreviewCanvas	private void OnPreviewReady(CameraPreviewCanvas.Slot slot, XRCoreCameraPreview.PreviewInfo info, string labelText)	0x1D59090	1212	native/CameraPreviewCanvas.c	2292	native/arm64/CameraPreviewCanvas.asm	2974
+XRCoreHelper.CameraPreviewCanvas	private void LateUpdate()	0x1D5954C	1064	native/CameraPreviewCanvas.c	2495	native/arm64/CameraPreviewCanvas.asm	3281
+XRCoreHelper.CameraPreviewCanvas	private void OnPreviewError(CameraPreviewCanvas.Slot slot, int handle, string message)	0x1D59974	220	native/CameraPreviewCanvas.c	2663	native/arm64/CameraPreviewCanvas.asm	3551
+XRCoreHelper.CameraPreviewCanvas	private void OnPreviewClosed(CameraPreviewCanvas.Slot slot, int handle)	0x1D59BF4	12	native/CameraPreviewCanvas.c	2696	native/arm64/CameraPreviewCanvas.asm	3610
+XRCoreHelper.CameraPreviewCanvas	private CameraPreviewCanvas.Slot AllocateInternalSlot()	0x1D57AB0	224	native/CameraPreviewCanvas.c	2710	native/arm64/CameraPreviewCanvas.asm	3617
+XRCoreHelper.CameraPreviewCanvas	private CameraPreviewCanvas.Slot AllocateUvcSlot()	0x1D58BE4	240	native/CameraPreviewCanvas.c	2758	native/arm64/CameraPreviewCanvas.asm	3677
+XRCoreHelper.CameraPreviewCanvas	private bool IsImageInUse(RawImage image)	0x1D59C00	224	native/CameraPreviewCanvas.c	2814	native/arm64/CameraPreviewCanvas.asm	3741
+XRCoreHelper.CameraPreviewCanvas	private CameraPreviewCanvas.Slot CreateSlot(RawImage image, RenderTexture displayRT, bool isInternal)	0x1D59CE0	312	native/CameraPreviewCanvas.c	2860	native/arm64/CameraPreviewCanvas.asm	3801
+XRCoreHelper.CameraPreviewCanvas	private void ReleaseSlot(CameraPreviewCanvas.Slot slot)	0x1D59A50	420	native/CameraPreviewCanvas.c	2921	native/arm64/CameraPreviewCanvas.asm	3883
+XRCoreHelper.CameraPreviewCanvas	public void .ctor()	0x1D59E28	336	native/CameraPreviewCanvas.c	3007	native/arm64/CameraPreviewCanvas.asm	3992
+XRCoreHelper.HandPoseRecorder	private void OnEnable()	0x1D5B034	348	native/HandPoseRecorder.c	3	native/arm64/HandPoseRecorder.asm	3
+XRCoreHelper.HandPoseRecorder	private void OnDisable()	0x1D5B190	284	native/HandPoseRecorder.c	59	native/arm64/HandPoseRecorder.asm	94
+XRCoreHelper.HandPoseRecorder	private void OnDestroy()	0x1D5B4D4	4	native/HandPoseRecorder.c	117	native/arm64/HandPoseRecorder.asm	169
+XRCoreHelper.HandPoseRecorder	private void HandleRecordingStarted()	0x1D5B4D8	1092	native/HandPoseRecorder.c	127	native/arm64/HandPoseRecorder.asm	174
+XRCoreHelper.HandPoseRecorder	private void HandleRecordingStopped()	0x1D5BCC4	404	native/HandPoseRecorder.c	311	native/arm64/HandPoseRecorder.asm	451
+XRCoreHelper.HandPoseRecorder	private void RecordTrackStats(int frameCount)	0x1D5BE58	852	native/HandPoseRecorder.c	370	native/arm64/HandPoseRecorder.asm	556
+XRCoreHelper.HandPoseRecorder	private void LateUpdate()	0x1D5C1AC	1064	native/HandPoseRecorder.c	524	native/arm64/HandPoseRecorder.asm	773
+XRCoreHelper.HandPoseRecorder	private void CopyJoints(Transform[] bones, bool tracked, int baseIdx)	0x1D5C5D4	704	native/HandPoseRecorder.c	747	native/arm64/HandPoseRecorder.asm	1043
+XRCoreHelper.HandPoseRecorder	private void WriterThreadMain(object pathObj)	0x1D5C894	1164	native/HandPoseRecorder.c	891	native/arm64/HandPoseRecorder.asm	1223
+XRCoreHelper.HandPoseRecorder	private void FormatRow(StringBuilder sb, int slot)	0x1D5CDA8	288	native/HandPoseRecorder.c	1110	native/arm64/HandPoseRecorder.asm	1518
+XRCoreHelper.HandPoseRecorder	private static void AppendPose(StringBuilder sb, Vector3 p, Quaternion q)	0x1D5CEC8	580	native/HandPoseRecorder.c	1169	native/arm64/HandPoseRecorder.asm	1594
+XRCoreHelper.HandPoseRecorder	private void WriteHeader(StreamWriter w)	0x1D5CD20	136	native/HandPoseRecorder.c	1269	native/arm64/HandPoseRecorder.asm	1743
+XRCoreHelper.HandPoseRecorder	private void AllocateRing()	0x1D5BBC0	260	native/HandPoseRecorder.c	1294	native/arm64/HandPoseRecorder.asm	1781
+XRCoreHelper.HandPoseRecorder	private void CacheBoneTransforms()	0x1D5BB84	60	native/HandPoseRecorder.c	1333	native/arm64/HandPoseRecorder.asm	1850
+XRCoreHelper.HandPoseRecorder	private Transform[] BuildBoneTable(OVRSkeleton skel)	0x1D5D10C	892	native/HandPoseRecorder.c	1354	native/arm64/HandPoseRecorder.asm	1869
+XRCoreHelper.HandPoseRecorder	private string ResolveSessionFilePath()	0x1D5B91C	616	native/HandPoseRecorder.c	1540	native/arm64/HandPoseRecorder.asm	2096
+XRCoreHelper.HandPoseRecorder	private void StopWriter()	0x1D5B2AC	356	native/HandPoseRecorder.c	1657	native/arm64/HandPoseRecorder.asm	2254
+XRCoreHelper.HandPoseRecorder	private void RestoreMeshVisibility()	0x1D5B410	196	native/HandPoseRecorder.c	1736	native/arm64/HandPoseRecorder.asm	2347
+XRCoreHelper.HandPoseRecorder	public void .ctor()	0x1D5D488	140	native/HandPoseRecorder.c	1782	native/arm64/HandPoseRecorder.asm	2400
+XRCoreHelper.XRCoreCameraPreview.PreviewReadyCallback	public void .ctor(object object, IntPtr method)	0x1D57B90	160	native/XRCoreCameraPreview.c	3	native/arm64/XRCoreCameraPreview.asm	3
+XRCoreHelper.XRCoreCameraPreview.PreviewReadyCallback	public virtual void Invoke(XRCoreCameraPreview.PreviewInfo info)	0x1D5DE50	60	native/XRCoreCameraPreview.c	40	native/arm64/XRCoreCameraPreview.asm	47
+XRCoreHelper.XRCoreCameraPreview.PreviewReadyCallback	public virtual IAsyncResult BeginInvoke(XRCoreCameraPreview.PreviewInfo info, AsyncCallback callback, object object)	0x1D5DE8C	140	native/XRCoreCameraPreview.c	57	native/arm64/XRCoreCameraPreview.asm	66
+XRCoreHelper.XRCoreCameraPreview.PreviewReadyCallback	public virtual void EndInvoke(IAsyncResult result)	0x1D5DF18	12	native/XRCoreCameraPreview.c	79	native/arm64/XRCoreCameraPreview.asm	105
+XRCoreHelper.XRCoreCameraPreview.PreviewErrorCallback	public void .ctor(object object, IntPtr method)	0x1D57C30	160	native/XRCoreCameraPreview.c	90	native/arm64/XRCoreCameraPreview.asm	112
+XRCoreHelper.XRCoreCameraPreview.PreviewErrorCallback	public virtual void Invoke(int handle, string message)	0x1D5DF24	20	native/XRCoreCameraPreview.c	127	native/arm64/XRCoreCameraPreview.asm	156
+XRCoreHelper.XRCoreCameraPreview.PreviewErrorCallback	public virtual IAsyncResult BeginInvoke(int handle, string message, AsyncCallback callback, object object)	0x1D5DF38	112	native/XRCoreCameraPreview.c	141	native/arm64/XRCoreCameraPreview.asm	165
+XRCoreHelper.XRCoreCameraPreview.PreviewErrorCallback	public virtual void EndInvoke(IAsyncResult result)	0x1D5DFA8	12	native/XRCoreCameraPreview.c	166	native/arm64/XRCoreCameraPreview.asm	197
+XRCoreHelper.XRCoreCameraPreview.PreviewClosedCallback	public void .ctor(object object, IntPtr method)	0x1D57CD0	160	native/XRCoreCameraPreview.c	177	native/arm64/XRCoreCameraPreview.asm	204
+XRCoreHelper.XRCoreCameraPreview.PreviewClosedCallback	public virtual void Invoke(int handle)	0x1D5DFB4	20	native/XRCoreCameraPreview.c	214	native/arm64/XRCoreCameraPreview.asm	248
+XRCoreHelper.XRCoreCameraPreview.PreviewClosedCallback	public virtual IAsyncResult BeginInvoke(int handle, AsyncCallback callback, object object)	0x1D5DFC8	92	native/XRCoreCameraPreview.c	228	native/arm64/XRCoreCameraPreview.asm	257
+XRCoreHelper.XRCoreCameraPreview.PreviewClosedCallback	public virtual void EndInvoke(IAsyncResult result)	0x1D5E024	12	native/XRCoreCameraPreview.c	249	native/arm64/XRCoreCameraPreview.asm	284
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy.<>c__DisplayClass4_0	public void .ctor()	0x1D5E314	8	native/XRCoreCameraPreview.c	260	native/arm64/XRCoreCameraPreview.asm	291
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy.<>c__DisplayClass4_0	internal void <onPreviewReady>b__0()	0x1D5E790	644	native/XRCoreCameraPreview.c	271	native/arm64/XRCoreCameraPreview.asm	297
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy.<>c__DisplayClass5_0	public void .ctor()	0x1D5E600	8	native/XRCoreCameraPreview.c	384	native/arm64/XRCoreCameraPreview.asm	462
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy.<>c__DisplayClass5_0	internal void <onPreviewError>b__0()	0x1D5EA14	56	native/XRCoreCameraPreview.c	395	native/arm64/XRCoreCameraPreview.asm	468
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy.<>c__DisplayClass6_0	public void .ctor()	0x1D5E788	8	native/XRCoreCameraPreview.c	420	native/arm64/XRCoreCameraPreview.asm	486
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy.<>c__DisplayClass6_0	internal void <onPreviewClosed>b__0()	0x1D5EA4C	48	native/XRCoreCameraPreview.c	431	native/arm64/XRCoreCameraPreview.asm	492
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy	public void .ctor(XRCoreCameraPreview.PreviewReadyCallback r, XRCoreCameraPreview.PreviewErrorCallback e, XRCoreCameraPreview.PreviewClosedCallback c)	0x1D5DB14	188	native/XRCoreCameraPreview.c	456	native/arm64/XRCoreCameraPreview.asm	508
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy	public void onPreviewReady(int handle, int textureId, int width, int height)	0x1D5E030	740	native/XRCoreCameraPreview.c	486	native/arm64/XRCoreCameraPreview.asm	559
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy	public void onPreviewError(int handle, string message)	0x1D5E464	412	native/XRCoreCameraPreview.c	591	native/arm64/XRCoreCameraPreview.asm	748
+XRCoreHelper.XRCoreCameraPreview.PreviewListenerProxy	public void onPreviewClosed(int handle)	0x1D5E608	384	native/XRCoreCameraPreview.c	650	native/arm64/XRCoreCameraPreview.asm	855
+XRCoreHelper.XRCoreCameraPreview.UvcDeviceListenerProxy.<>c	private static void .cctor()	0x1D5EBBC	104	native/XRCoreCameraPreview.c	704	native/arm64/XRCoreCameraPreview.asm	955
+XRCoreHelper.XRCoreCameraPreview.UvcDeviceListenerProxy.<>c	public void .ctor()	0x1D5EC24	8	native/XRCoreCameraPreview.c	724	native/arm64/XRCoreCameraPreview.asm	985
+XRCoreHelper.XRCoreCameraPreview.UvcDeviceListenerProxy.<>c	internal void <onDevicesChanged>b__1_0()	0x1D5EC2C	116	native/XRCoreCameraPreview.c	735	native/arm64/XRCoreCameraPreview.asm	991
+XRCoreHelper.XRCoreCameraPreview.UvcDeviceListenerProxy	public void .ctor()	0x1D5D98C	112	native/XRCoreCameraPreview.c	765	native/arm64/XRCoreCameraPreview.asm	1024
+XRCoreHelper.XRCoreCameraPreview.UvcDeviceListenerProxy	public void onDevicesChanged()	0x1D5EA7C	320	native/XRCoreCameraPreview.c	790	native/arm64/XRCoreCameraPreview.asm	1056
+XRCoreHelper.XRCoreCameraPreview.VolumeKeyListenerProxy.<>c__DisplayClass1_0	public void .ctor()	0x1D5ED74	8	native/XRCoreCameraPreview.c	851	native/arm64/XRCoreCameraPreview.asm	1140
+XRCoreHelper.XRCoreCameraPreview.VolumeKeyListenerProxy.<>c__DisplayClass1_0	internal void <onVolumeKeyDown>b__0()	0x1D5EE58	124	native/XRCoreCameraPreview.c	862	native/arm64/XRCoreCameraPreview.asm	1146
+XRCoreHelper.XRCoreCameraPreview.VolumeKeyListenerProxy.<>c__DisplayClass2_0	public void .ctor()	0x1D5EE50	8	native/XRCoreCameraPreview.c	894	native/arm64/XRCoreCameraPreview.asm	1181
+XRCoreHelper.XRCoreCameraPreview.VolumeKeyListenerProxy.<>c__DisplayClass2_0	internal void <onVolumeKeyUp>b__0()	0x1D5EED4	124	native/XRCoreCameraPreview.c	905	native/arm64/XRCoreCameraPreview.asm	1187
+XRCoreHelper.XRCoreCameraPreview.VolumeKeyListenerProxy	public void .ctor()	0x1D5DBD0	112	native/XRCoreCameraPreview.c	937	native/arm64/XRCoreCameraPreview.asm	1222
+XRCoreHelper.XRCoreCameraPreview.VolumeKeyListenerProxy	public void onVolumeKeyDown(int keyCode)	0x1D5ECA0	212	native/XRCoreCameraPreview.c	962	native/arm64/XRCoreCameraPreview.asm	1254
+XRCoreHelper.XRCoreCameraPreview.VolumeKeyListenerProxy	public void onVolumeKeyUp(int keyCode)	0x1D5ED7C	212	native/XRCoreCameraPreview.c	1002	native/arm64/XRCoreCameraPreview.asm	1311
+XRCoreHelper.XRCoreCameraPreview	public static void add_OnUvcDevicesChanged(Action value)	0x1D5A894	216	native/XRCoreCameraPreview.c	1042	native/arm64/XRCoreCameraPreview.asm	1368
+XRCoreHelper.XRCoreCameraPreview	public static void remove_OnUvcDevicesChanged(Action value)	0x1D54AB0	216	native/XRCoreCameraPreview.c	1083	native/arm64/XRCoreCameraPreview.asm	1426
+XRCoreHelper.XRCoreCameraPreview	public static void add_OnVolumeKeyDown(Action<int> value)	0x1D55654	244	native/XRCoreCameraPreview.c	1124	native/arm64/XRCoreCameraPreview.asm	1484
+XRCoreHelper.XRCoreCameraPreview	public static void remove_OnVolumeKeyDown(Action<int> value)	0x1D559A8	244	native/XRCoreCameraPreview.c	1172	native/arm64/XRCoreCameraPreview.asm	1549
+XRCoreHelper.XRCoreCameraPreview	public static void add_OnVolumeKeyUp(Action<int> value)	0x1D5D514	244	native/XRCoreCameraPreview.c	1220	native/arm64/XRCoreCameraPreview.asm	1614
+XRCoreHelper.XRCoreCameraPreview	public static void remove_OnVolumeKeyUp(Action<int> value)	0x1D5D608	244	native/XRCoreCameraPreview.c	1268	native/arm64/XRCoreCameraPreview.asm	1679
+XRCoreHelper.XRCoreCameraPreview	public static void Initialize()	0x1D5A3A4	1264	native/XRCoreCameraPreview.c	1316	native/arm64/XRCoreCameraPreview.asm	1744
+XRCoreHelper.XRCoreCameraPreview	public static bool IsSharedContextReady()	0x1D5ADF4	504	native/XRCoreCameraPreview.c	1511	native/arm64/XRCoreCameraPreview.asm	2064
+XRCoreHelper.XRCoreCameraPreview	public static void StartUvcSubsystem()	0x1D5A96C	660	native/XRCoreCameraPreview.c	1607	native/arm64/XRCoreCameraPreview.asm	2194
+XRCoreHelper.XRCoreCameraPreview	public static void StopUvcSubsystem()	0x1D5D9FC	280	native/XRCoreCameraPreview.c	1729	native/arm64/XRCoreCameraPreview.asm	2363
+XRCoreHelper.XRCoreCameraPreview	public static List<string> ListUvcDevices()	0x1D5868C	416	native/XRCoreCameraPreview.c	1785	native/arm64/XRCoreCameraPreview.asm	2437
+XRCoreHelper.XRCoreCameraPreview	public static string DescribeUvcDevice(string deviceName)	0x1D58CD4	264	native/XRCoreCameraPreview.c	1857	native/arm64/XRCoreCameraPreview.asm	2545
+XRCoreHelper.XRCoreCameraPreview	public static int OpenInternalCamera(XRCoreCameraPreview.Facing facing, int width, int height, XRCoreCameraPreview.PreviewReadyCallback onReady, XRCoreCameraPreview.PreviewErrorCallback onError, XRCoreCameraPreview.PreviewClosedCallback onClosed)	0x1D57D70	720	native/XRCoreCameraPreview.c	1915	native/arm64/XRCoreCameraPreview.asm	2615
+XRCoreHelper.XRCoreCameraPreview	public static int OpenUvcCamera(string deviceName, int width, int height, XRCoreCameraPreview.PreviewReadyCallback onReady, XRCoreCameraPreview.PreviewErrorCallback onError, XRCoreCameraPreview.PreviewClosedCallback onClosed)	0x1D58DDC	692	native/XRCoreCameraPreview.c	2034	native/arm64/XRCoreCameraPreview.asm	2799
+XRCoreHelper.XRCoreCameraPreview	public static void Close(int handle)	0x1D54E94	308	native/XRCoreCameraPreview.c	2150	native/arm64/XRCoreCameraPreview.asm	2976
+XRCoreHelper.XRCoreCameraPreview	public static void EnableVolumeKeyEvents()	0x1D55748	608	native/XRCoreCameraPreview.c	2213	native/arm64/XRCoreCameraPreview.asm	3057
+XRCoreHelper.XRCoreCameraPreview	public static void DisableVolumeKeyEvents()	0x1D5DC40	384	native/XRCoreCameraPreview.c	2317	native/arm64/XRCoreCameraPreview.asm	3213
+XRCoreHelper.XRCoreCameraPreview	private static void EnsurePluginLoaded()	0x1D5D8C4	200	native/XRCoreCameraPreview.c	2388	native/arm64/XRCoreCameraPreview.asm	3313
+XRCoreHelper.XRCoreCameraPreview	private static void .cctor()	0x1D5DDC0	144	native/XRCoreCameraPreview.c	2421	native/arm64/XRCoreCameraPreview.asm	3367
+XRCoreHelper.XRCoreCameraPreviewDispatcher	private static extern IntPtr GetRenderEventFunc()	0x1D5EF50	100	native/XRCoreCameraPreviewDispatcher.c	3	native/arm64/XRCoreCameraPreviewDispatcher.asm	3
+XRCoreHelper.XRCoreCameraPreviewDispatcher	public static void Enqueue(Action action)	0x1D5E31C	328	native/XRCoreCameraPreviewDispatcher.c	31	native/arm64/XRCoreCameraPreviewDispatcher.asm	32
+XRCoreHelper.XRCoreCameraPreviewDispatcher	public static void EnsureInstance()	0x1D5D6FC	356	native/XRCoreCameraPreviewDispatcher.c	100	native/arm64/XRCoreCameraPreviewDispatcher.asm	118
+XRCoreHelper.XRCoreCameraPreviewDispatcher	public static void EnsureRenderEventAttached()	0x1D5D860	100	native/XRCoreCameraPreviewDispatcher.c	151	native/arm64/XRCoreCameraPreviewDispatcher.asm	211
+XRCoreHelper.XRCoreCameraPreviewDispatcher	private void AttachCommandBufferIfNeeded()	0x1D5EFB4	772	native/XRCoreCameraPreviewDispatcher.c	181	native/arm64/XRCoreCameraPreviewDispatcher.asm	240
+XRCoreHelper.XRCoreCameraPreviewDispatcher	private void Update()	0x1D5F2B8	948	native/XRCoreCameraPreviewDispatcher.c	272	native/arm64/XRCoreCameraPreviewDispatcher.asm	437
+XRCoreHelper.XRCoreCameraPreviewDispatcher	private void OnDestroy()	0x1D5F66C	180	native/XRCoreCameraPreviewDispatcher.c	397	native/arm64/XRCoreCameraPreviewDispatcher.asm	678
+XRCoreHelper.XRCoreCameraPreviewDispatcher	public void .ctor()	0x1D5F720	8	native/XRCoreCameraPreviewDispatcher.c	444	native/arm64/XRCoreCameraPreviewDispatcher.asm	727
+XRCoreHelper.XRCoreCameraPreviewDispatcher	private static void .cctor()	0x1D5F728	204	native/XRCoreCameraPreviewDispatcher.c	454	native/arm64/XRCoreCameraPreviewDispatcher.asm	733
+XRCoreHelper.XRCoreRecorder.RecordingListener	public void .ctor(Action<int, string> started, Action<int, string, int> stopped, Action<int, string> error)	0x1D5FEA4	188	native/XRCoreRecorder.c	3	native/arm64/XRCoreRecorder.asm	3
+XRCoreHelper.XRCoreRecorder.RecordingListener	public void onRecordingStarted(int handle, string filePath)	0x1D614AC	28	native/XRCoreRecorder.c	32	native/arm64/XRCoreRecorder.asm	54
+XRCoreHelper.XRCoreRecorder.RecordingListener	public void onRecordingStopped(int handle, string filePath, int frameCount)	0x1D614C8	28	native/XRCoreRecorder.c	52	native/arm64/XRCoreRecorder.asm	65
+XRCoreHelper.XRCoreRecorder.RecordingListener	public void onRecordingError(int handle, string message)	0x1D614E4	28	native/XRCoreRecorder.c	73	native/arm64/XRCoreRecorder.asm	76
+XRCoreHelper.XRCoreRecorder.<>c	private static void .cctor()	0x1D61500	104	native/XRCoreRecorder.c	93	native/arm64/XRCoreRecorder.asm	87
+XRCoreHelper.XRCoreRecorder.<>c	public void .ctor()	0x1D61568	8	native/XRCoreRecorder.c	113	native/arm64/XRCoreRecorder.asm	117
+XRCoreHelper.XRCoreRecorder.<>c	internal void <StartUvcTrack>b__41_0(int h2, string path)	0x1D61570	224	native/XRCoreRecorder.c	123	native/arm64/XRCoreRecorder.asm	123
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass40_0	public void .ctor()	0x1D60C64	8	native/XRCoreRecorder.c	164	native/arm64/XRCoreRecorder.asm	183
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass40_0	internal void <StartRecording>b__3()	0x1D61658	156	native/XRCoreRecorder.c	174	native/arm64/XRCoreRecorder.asm	189
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass40_1	public void .ctor()	0x1D60D70	8	native/XRCoreRecorder.c	206	native/arm64/XRCoreRecorder.asm	232
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass40_1	internal void <StartRecording>b__4()	0x1D616F4	56	native/XRCoreRecorder.c	216	native/arm64/XRCoreRecorder.asm	238
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass40_2	public void .ctor()	0x1D60E74	8	native/XRCoreRecorder.c	240	native/arm64/XRCoreRecorder.asm	256
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass40_2	internal void <StartRecording>b__5()	0x1D6172C	172	native/XRCoreRecorder.c	250	native/arm64/XRCoreRecorder.asm	262
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass41_0	public void .ctor()	0x1D61650	8	native/XRCoreRecorder.c	297	native/arm64/XRCoreRecorder.asm	309
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass41_0	internal void <StartUvcTrack>b__3()	0x1D617D8	140	native/XRCoreRecorder.c	307	native/arm64/XRCoreRecorder.asm	315
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass41_1	public void .ctor()	0x1D60F80	8	native/XRCoreRecorder.c	331	native/arm64/XRCoreRecorder.asm	354
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass41_1	internal void <StartUvcTrack>b__4()	0x1D61864	56	native/XRCoreRecorder.c	341	native/arm64/XRCoreRecorder.asm	360
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass41_2	public void .ctor()	0x1D61084	8	native/XRCoreRecorder.c	365	native/arm64/XRCoreRecorder.asm	378
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass41_2	internal void <StartUvcTrack>b__5()	0x1D6189C	196	native/XRCoreRecorder.c	375	native/arm64/XRCoreRecorder.asm	384
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass43_0	public void .ctor()	0x1D61190	8	native/XRCoreRecorder.c	413	native/arm64/XRCoreRecorder.asm	437
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass43_0	internal void <StopRecording>b__2()	0x1D61960	84	native/XRCoreRecorder.c	423	native/arm64/XRCoreRecorder.asm	443
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass43_1	public void .ctor()	0x1D61294	8	native/XRCoreRecorder.c	455	native/arm64/XRCoreRecorder.asm	468
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass43_1	internal void <StopRecording>b__3()	0x1D619B4	168	native/XRCoreRecorder.c	465	native/arm64/XRCoreRecorder.asm	474
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass43_2	public void .ctor()	0x1D613A0	8	native/XRCoreRecorder.c	511	native/arm64/XRCoreRecorder.asm	520
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass43_2	internal void <StopRecording>b__6()	0x1D61A5C	56	native/XRCoreRecorder.c	521	native/arm64/XRCoreRecorder.asm	526
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass43_3	public void .ctor()	0x1D614A4	8	native/XRCoreRecorder.c	545	native/arm64/XRCoreRecorder.asm	544
+XRCoreHelper.XRCoreRecorder.<>c__DisplayClass43_3	internal void <StopRecording>b__7()	0x1D61A94	48	native/XRCoreRecorder.c	555	native/arm64/XRCoreRecorder.asm	550
+XRCoreHelper.XRCoreRecorder	public void add_OnFileSaveComplete(Action<string, int> value)	0x1D553BC	176	native/XRCoreRecorder.c	579	native/arm64/XRCoreRecorder.asm	566
+XRCoreHelper.XRCoreRecorder	public void remove_OnFileSaveComplete(Action<string, int> value)	0x1D55B4C	176	native/XRCoreRecorder.c	619	native/arm64/XRCoreRecorder.asm	614
+XRCoreHelper.XRCoreRecorder	public void add_OnFileSaveFailed(Action<string> value)	0x1D5546C	176	native/XRCoreRecorder.c	659	native/arm64/XRCoreRecorder.asm	662
+XRCoreHelper.XRCoreRecorder	public void remove_OnFileSaveFailed(Action<string> value)	0x1D55BFC	176	native/XRCoreRecorder.c	699	native/arm64/XRCoreRecorder.asm	710
+XRCoreHelper.XRCoreRecorder	public void add_OnStatusUpdate(Action<string> value)	0x1D5530C	176	native/XRCoreRecorder.c	739	native/arm64/XRCoreRecorder.asm	758
+XRCoreHelper.XRCoreRecorder	public void remove_OnStatusUpdate(Action<string> value)	0x1D55A9C	176	native/XRCoreRecorder.c	779	native/arm64/XRCoreRecorder.asm	806
+XRCoreHelper.XRCoreRecorder	public void add_OnRecordingStarted(Action value)	0x1D5551C	156	native/XRCoreRecorder.c	819	native/arm64/XRCoreRecorder.asm	854
+XRCoreHelper.XRCoreRecorder	public void remove_OnRecordingStarted(Action value)	0x1D55CAC	156	native/XRCoreRecorder.c	849	native/arm64/XRCoreRecorder.asm	897
+XRCoreHelper.XRCoreRecorder	public void add_OnRecordingStopped(Action value)	0x1D555B8	156	native/XRCoreRecorder.c	879	native/arm64/XRCoreRecorder.asm	940
+XRCoreHelper.XRCoreRecorder	public void remove_OnRecordingStopped(Action value)	0x1D55D48	156	native/XRCoreRecorder.c	909	native/arm64/XRCoreRecorder.asm	983
+XRCoreHelper.XRCoreRecorder	public bool get_IsRecording()	0x1D5F7F4	8	native/XRCoreRecorder.c	939	native/arm64/XRCoreRecorder.asm	1026
+XRCoreHelper.XRCoreRecorder	public string get_LastOutputPath()	0x1D5F7FC	8	native/XRCoreRecorder.c	948	native/arm64/XRCoreRecorder.asm	1032
+XRCoreHelper.XRCoreRecorder	private void set_LastOutputPath(string value)	0x1D5F804	8	native/XRCoreRecorder.c	958	native/arm64/XRCoreRecorder.asm	1038
+XRCoreHelper.XRCoreRecorder	private void OnDestroy()	0x1D5F80C	60	native/XRCoreRecorder.c	969	native/arm64/XRCoreRecorder.asm	1044
+XRCoreHelper.XRCoreRecorder	public void ToggleRecording()	0x1D57298	16	native/XRCoreRecorder.c	990	native/arm64/XRCoreRecorder.asm	1063
+XRCoreHelper.XRCoreRecorder	public void StartRecording()	0x1D55EAC	2684	native/XRCoreRecorder.c	1004	native/arm64/XRCoreRecorder.asm	1071
+XRCoreHelper.XRCoreRecorder	private void StartUvcTrack(CameraPreviewCanvas.UvcSlotInfo u)	0x1D5FF60	2472	native/XRCoreRecorder.c	1428	native/arm64/XRCoreRecorder.asm	1746
+XRCoreHelper.XRCoreRecorder	private void Update()	0x1D60908	344	native/XRCoreRecorder.c	1776	native/arm64/XRCoreRecorder.asm	2368
+XRCoreHelper.XRCoreRecorder	public void StopRecording()	0x1D56928	2288	native/XRCoreRecorder.c	1828	native/arm64/XRCoreRecorder.asm	2458
+XRCoreHelper.XRCoreRecorder	private void EnsurePlugin()	0x1D5F848	180	native/XRCoreRecorder.c	2064	native/arm64/XRCoreRecorder.asm	3034
+XRCoreHelper.XRCoreRecorder	private bool HasStoragePermission()	0x1D5F8FC	440	native/XRCoreRecorder.c	2100	native/arm64/XRCoreRecorder.asm	3083
+XRCoreHelper.XRCoreRecorder	private void RequestStoragePermission()	0x1D5FAB4	1008	native/XRCoreRecorder.c	2189	native/arm64/XRCoreRecorder.asm	3197
+XRCoreHelper.XRCoreRecorder	public void .ctor()	0x1D60A60	264	native/XRCoreRecorder.c	2373	native/arm64/XRCoreRecorder.asm	3453
+XRCoreHelper.XRCoreRecorder	private void <StartRecording>b__40_0(int h2, string path)	0x1D60B68	252	native/XRCoreRecorder.c	2409	native/arm64/XRCoreRecorder.asm	3523
+XRCoreHelper.XRCoreRecorder	private void <StartRecording>b__40_1(int h2, string path, int frames)	0x1D60C6C	260	native/XRCoreRecorder.c	2452	native/arm64/XRCoreRecorder.asm	3590
+XRCoreHelper.XRCoreRecorder	private void <StartRecording>b__40_2(int h2, string err)	0x1D60D78	252	native/XRCoreRecorder.c	2498	native/arm64/XRCoreRecorder.asm	3659
+XRCoreHelper.XRCoreRecorder	private void <StartUvcTrack>b__41_1(int h2, string path, int frames)	0x1D60E7C	260	native/XRCoreRecorder.c	2541	native/arm64/XRCoreRecorder.asm	3726
+XRCoreHelper.XRCoreRecorder	private void <StartUvcTrack>b__41_2(int h2, string err)	0x1D60F88	252	native/XRCoreRecorder.c	2587	native/arm64/XRCoreRecorder.asm	3795
+XRCoreHelper.XRCoreRecorder	private void <StopRecording>b__43_0(int h2, string path, int frames)	0x1D6108C	260	native/XRCoreRecorder.c	2615	native/arm64/XRCoreRecorder.asm	3862
+XRCoreHelper.XRCoreRecorder	private void <StopRecording>b__43_1(int h2, string err)	0x1D61198	252	native/XRCoreRecorder.c	2661	native/arm64/XRCoreRecorder.asm	3931
+XRCoreHelper.XRCoreRecorder	private void <StopRecording>b__43_4(int h2, string path, int frames)	0x1D6129C	260	native/XRCoreRecorder.c	2704	native/arm64/XRCoreRecorder.asm	3998
+XRCoreHelper.XRCoreRecorder	private void <StopRecording>b__43_5(int h2, string err)	0x1D613A8	252	native/XRCoreRecorder.c	2750	native/arm64/XRCoreRecorder.asm	4067
